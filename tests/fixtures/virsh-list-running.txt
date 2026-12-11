@@ -1,0 +1,12 @@
+ Id   Name             State
+---------------------------------
+ 1    debian13         running
+ 2    Omarchy          running
+ -    archlinux        shut off
+ -    booth            shut off
+ -    HubN OPNSense    shut off
+ -    proxmox9-1       shut off
+ -    win10            paused
+ -    migration-test   in shutdown
+ -    crashy           crashed
+ -    sleeper          pmsuspended

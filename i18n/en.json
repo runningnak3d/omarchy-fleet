@@ -1,0 +1,76 @@
+{
+  "panel.title": "Fleet",
+  "panel.summary": "%1 running · CPU %2 · RAM %3",
+  "panel.host": "Host: CPU %1 · RAM %2",
+  "panel.noEngines": "No supported engines found",
+  "panel.noEnginesHint": "Fleet reads lxc, virsh, docker, podman, and machinectl. Install any of them to manage it here.",
+  "panel.readOnly": "Read-only",
+  "panel.refresh": "Refresh",
+  "panel.search": "Search",
+
+  "filter.all": "All",
+  "filter.running": "Running",
+  "filter.stopped": "Stopped",
+  "filter.problems": "Problems",
+
+  "engine.empty": "No instances",
+  "engine.denied": "Permission denied",
+  "engine.error": "Not reachable",
+  "engine.dockerDeniedHint": "Your user can't reach the Docker socket. Add yourself to the docker group (root-equivalent) or set up rootless Docker, then reopen this panel.",
+  "engine.podmanHint": "Podman's daemon is not reachable.",
+  "engine.machinedHint": "Listing systemd machines needs admin authorization once root-owned machines (libvirt VMs) are running. Fleet stops asking rather than prompting; see its README for an allow rule.",
+
+  "state.running": "Running",
+  "state.paused": "Paused",
+  "state.restarting": "Restarting",
+  "state.transition": "Transitioning",
+  "state.stopped": "Stopped",
+  "state.other": "Unhealthy",
+  "state.unknown": "Unknown",
+
+  "kind.vm": "VM",
+  "kind.container": "Container",
+
+  "row.stats": "CPU %1 · RAM %2",
+  "row.detail.image": "Image",
+  "row.detail.os": "OS",
+  "row.detail.id": "ID",
+  "row.detail.address": "Address",
+  "row.detail.pid": "PID",
+  "row.detail.processes": "Processes",
+  "row.detail.exit": "Exit code",
+  "row.detail.state": "State",
+  "row.detail.ports": "Ports",
+
+  "action.start": "Start",
+  "action.stop": "Stop",
+  "action.restart": "Restart",
+  "action.pause": "Pause",
+  "action.unpause": "Resume",
+  "action.resume": "Resume",
+  "action.forceStop": "Force off",
+  "action.remove": "Remove",
+  "action.console": "Console",
+  "action.shell": "Shell",
+  "action.logs": "Logs",
+  "action.display": "Display",
+
+  "confirm.delete": "Remove for good",
+
+  "selection.count": { "one": "%1 selected", "other": "%1 selected" },
+  "selection.start": "Start",
+  "selection.stop": "Stop",
+  "selection.restart": "Restart",
+  "selection.clear": "Clear",
+
+  "error.actionFailed": "%1",
+
+  "notify.stopped": "%1 stopped",
+  "notify.unhealthy": "%1 became unhealthy",
+
+  "glance.summary": "%1/%2 running",
+  "glance.pending": "sampling…",
+  "glance.more": "+%1 more",
+  "glance.noneRunning": "Nothing running",
+  "glance.stopped": { "one": "%1 stopped", "other": "%1 stopped" }
+}

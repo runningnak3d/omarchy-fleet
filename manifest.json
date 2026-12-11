@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "swango.fleet",
+  "name": "Fleet",
+  "version": "1.0.0",
+  "author": "Brian",
+  "description": "Unified containers and VMs: LXD, libvirt, Docker, Podman, and systemd machines",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Fleet",
+    "description": "Containers and VMs across LXD, libvirt, Docker/Podman, and systemd machines",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "intervalSec": 15,
+      "statsIntervalSec": 3,
+      "readOnly": false,
+      "notify": false,
+      "showWhenEmpty": false
+    },
+    "schema": [
+      {
+        "key": "engines",
+        "type": "multiselect",
+        "label": "Engines",
+        "description": "Which engines this widget should manage. Leave empty to include all detected engines.",
+        "noSelectionText": "All engines",
+        "placeholderText": "Search engines...",
+        "emptyText": "No engines",
+        "options": [
+          {
+            "value": "lxd",
+            "label": "LXD / Incus",
+            "description": "Containers and VMs managed by the LXD or Incus daemon"
+          },
+          {
+            "value": "libvirt",
+            "label": "libvirt / QEMU",
+            "description": "QEMU/KVM domains through virsh (qemu:///system)"
+          },
+          {
+            "value": "docker",
+            "label": "Docker",
+            "description": "Docker containers"
+          },
+          {
+            "value": "podman",
+            "label": "Podman",
+            "description": "Podman containers"
+          },
+          {
+            "value": "machined",
+            "label": "systemd machines",
+            "description": "nspawn containers and registered VMs via machinectl"
+          }
+        ]
+      },
+      {
+        "key": "intervalSec",
+        "type": "number",
+        "label": "Refresh interval (seconds)",
+        "description": "How often the closed widget re-checks instance lists. Set lower for faster tracking, higher to keep the bar cheap.",
+        "min": 5,
+        "max": 300,
+        "default": 15
+      },
+      {
+        "key": "statsIntervalSec",
+        "type": "number",
+        "label": "Stats interval (seconds)",
+        "description": "How often CPU and memory are re-sampled while the panel is open.",
+        "min": 1,
+        "max": 10,
+        "default": 3
+      },
+      {
+        "key": "readOnly",
+        "type": "toggle",
+        "label": "Read-only",
+        "description": "Disable every action that changes an instance. Status, stats, and logs still work.",
+        "default": false
+      },
+      {
+        "key": "notify",
+        "type": "toggle",
+        "label": "Notify on problems",
+        "description": "Desktop notification when a running instance stops or becomes unhealthy.",
+        "default": false
+      },
+      {
+        "key": "showWhenEmpty",
+        "type": "toggle",
+        "label": "Show when empty",
+        "description": "Keep the bar widget visible even when nothing is running anywhere.",
+        "default": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+arch           container   system   systemd-nspawn   Arch Linux     latest
+debian13-vm    vm          system   libvirt
+ubuntu-2204    container   system   systemd-nspawn   Ubuntu 22.04    jammy
+testvm         vm          system   libvirt

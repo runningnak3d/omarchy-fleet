@@ -1,0 +1,22 @@
+Domain: 'debian13'
+  balloon.current=2097152
+  balloon.maximum=2097152
+  balloon.rss=1155072
+  cpu.time=4287573985534
+  cpu.user=324970000000
+  cpu.system=55550772906
+
+Domain: 'HubN OPNSense'
+  balloon.current=1073741824
+  balloon.maximum=1073741824
+  balloon.rss=891234
+  cpu.time=999999999999
+  cpu.user=111111111111
+  cpu.system=222222222222
+
+Domain: 'Omarchy'
+  balloon.current=4194304
+  balloon.maximum=4194304
+  cpu.time=0
+  cpu.user=0
+  cpu.system=0

@@ -1,0 +1,13 @@
+ Id   Name             State
+---------------------------------
+ -    archlinux        shut off
+ -    booth            shut off
+ -    debian13         shut off
+ -    HubN OPNSense    shut off
+ -    Omarchy          shut off
+ -    proxmox9-1       shut off
+ -    proxmox9-2       shut off
+ -    proxmox9-3       shut off
+ -    win10            shut off
+ -    win10-physical   shut off
+
