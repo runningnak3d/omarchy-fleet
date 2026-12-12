@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "swango.fleet",
   "name": "Fleet",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Brian",
   "description": "Unified containers and VMs: LXD, libvirt, Docker, Podman, and systemd machines",
   "kinds": [
