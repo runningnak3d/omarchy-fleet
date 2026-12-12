@@ -102,7 +102,10 @@ QtObject {
 
   readonly property Process eventProc: Process {
     command: [cliBin, "events", "--filter", "type=container", "--format", "{{json .}}"]
-    stdout: StdioCollector {
+    // Line-based streaming: consumed output is discarded as it arrives,
+    // so an unbounded event stream can't grow the shell's memory while
+    // the panel is open (only the "something happened" signal is used).
+    stdout: SplitParser {
       onRead: function(data) {
         if (String(data).trim() !== "") engine.eventsTouched()
       }
